@@ -144,6 +144,31 @@
         <!-- Publications -->
         <tr>
           <td style="padding:16px;width:100%;vertical-align:top;">
+        
+            <style>
+              .publication-lace {
+                height: 24px;
+                margin: 10px 0;
+                opacity: 0.75;
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24' viewBox='0 0 20 24'%3E%3Cg fill='none' stroke='%23a8c4b7' stroke-width='0.8'%3E%3Cpath d='M0 3 Q10 28 20 3 M0 3 Q10 19 20 3 M0 3 H20'/%3E%3Ccircle cx='10' cy='12' r='2.5'/%3E%3Ccircle cx='5' cy='7' r='1.4'/%3E%3Ccircle cx='15' cy='7' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+                background-repeat: repeat-x;
+                background-position: center;
+              }
+        
+              .publication-image {
+                width: 100%;
+                height: auto;
+                border-radius: 4px;
+              }
+        
+              .publication-caption {
+                font-size: 0.7em;
+                text-align: center;
+                margin-top: 4px;
+                color: #666;
+              }
+            </style>
+        
             <h2>Publications</h2>
         
             <p style="font-size:0.9em;">
@@ -158,17 +183,18 @@
         
               <!-- Nature Communications 2025 -->
               <tr bgcolor="#ffffd0">
-                <td style="padding:16px;width:20%;vertical-align:middle">
+                <td style="padding:16px;width:20%;vertical-align:middle;">
                   <img src="images/golay_image.png"
-                       width="100%"
+                       class="publication-image"
                        alt="Golay metalens">
-                  <p style="font-size:0.7em;text-align:center;margin-top:4px;">
+        
+                  <p class="publication-caption">
                     Adapted from Wang et al.,
                     <em>Nature Communications</em>, 2025
                   </p>
                 </td>
         
-                <td style="padding:8px;width:80%;vertical-align:middle">
+                <td style="padding:16px;width:80%;vertical-align:middle;">
                   <a href="https://www.nature.com/articles/s41467-025-65188-y">
                     <span class="papertitle">
                       A Golay Metalens for Long-Range, Large Aperture,
@@ -206,19 +232,28 @@
                 </td>
               </tr>
         
+              <!-- Lace Divider -->
+              <tr>
+                <td colspan="2" style="padding:0;">
+                  <div class="publication-lace" aria-hidden="true"></div>
+                </td>
+              </tr>
+        
               <!-- ACS Nano 2026 -->
-              <tr>  
-              <td style="padding:16px;width:20%;vertical-align:middle">
+              <tr bgcolor="#ffffd0">
+                <td style="padding:16px;width:20%;vertical-align:middle;">
                   <img src="images/broadband_image.png"
-                       width="100%"
+                       class="publication-image"
                        alt="Broadband sparse metalens"
                        onerror="this.parentElement.style.visibility='hidden'">
-                  <p style="font-size:0.7em;text-align:center;margin-top:4px;">
-                    Adapted from Wang et al., <em>ACS Nano</em>, 2026
+        
+                  <p class="publication-caption">
+                    Adapted from Wang et al.,
+                    <em>ACS Nano</em>, 2026
                   </p>
                 </td>
         
-                <td style="padding:8px;width:80%;vertical-align:middle">
+                <td style="padding:16px;width:80%;vertical-align:middle;">
                   <a href="https://doi.org/10.1021/acsnano.6c13222">
                     <span class="papertitle">
                       Large-Aperture Inverse-Designed Sparse Meta-Optics
@@ -239,8 +274,12 @@
                   <em>ACS Nano</em>, 2026
                   <br>
         
-                  <a href="https://doi.org/10.1021/acsnano.6c13222">paper</a> /
-                  <a href="bibfiles/wang2026broadband.bib" download>BibTeX</a>
+                  <a href="https://doi.org/10.1021/acsnano.6c13222">
+                    paper
+                  </a> /
+                  <a href="bibfiles/wang2026broadband.bib" download>
+                    BibTeX
+                  </a>
         
                   <p>
                     We develop an inverse-design framework for large-aperture
@@ -253,19 +292,27 @@
                 </td>
               </tr>
         
+              <!-- Lace Divider -->
+              <tr>
+                <td colspan="2" style="padding:0;">
+                  <div class="publication-lace" aria-hidden="true"></div>
+                </td>
+              </tr>
+        
               <!-- CLEO 2026 -->
               <tr>
-                <td style="padding:16px;width:20%;vertical-align:middle">
+                <td style="padding:16px;width:20%;vertical-align:middle;">
                   <img src="images/cleo2026_image.png"
-                       width="100%"
+                       class="publication-image"
                        alt="Sparse optics and computational reconstruction"
                        onerror="this.parentElement.style.visibility='hidden'">
-                  <p style="font-size:0.7em;text-align:center;margin-top:4px;">
+        
+                  <p class="publication-caption">
                     Wang et al., <em>CLEO</em>, 2026
                   </p>
                 </td>
         
-                <td style="padding:8px;width:80%;vertical-align:middle">
+                <td style="padding:16px;width:80%;vertical-align:middle;">
                   <a href="https://doi.org/10.1364/CLEO_AT.2026.JTU.24">
                     <span class="papertitle">
                       Bridging Sparse Optics and Computational Reconstruction
@@ -283,8 +330,12 @@
                   <em>Conference on Lasers and Electro-Optics (CLEO)</em>, 2026
                   <br>
         
-                  <a href="https://doi.org/10.1364/CLEO_AT.2026.JTU.24">paper</a> /
-                  <a href="bibfiles/wang2026cleo.bib" download>BibTeX</a>
+                  <a href="https://doi.org/10.1364/CLEO_AT.2026.JTU.24">
+                    paper
+                  </a> /
+                  <a href="bibfiles/wang2026cleo.bib" download>
+                    BibTeX
+                  </a>
         
                   <p>
                     We investigate the interplay between sparse-aperture
@@ -296,19 +347,28 @@
                 </td>
               </tr>
         
+              <!-- Lace Divider -->
+              <tr>
+                <td colspan="2" style="padding:0;">
+                  <div class="publication-lace" aria-hidden="true"></div>
+                </td>
+              </tr>
+        
               <!-- Optics Letters 2023 -->
               <tr>
-                <td style="padding:16px;width:20%;vertical-align:middle">
+                <td style="padding:16px;width:20%;vertical-align:middle;">
                   <img src="images/mmi_image.png"
-                       width="100%"
+                       class="publication-image"
                        alt="Thin-film lithium niobate optical hybrid"
                        onerror="this.parentElement.style.visibility='hidden'">
-                  <p style="font-size:0.7em;text-align:center;margin-top:4px;">
-                    Adapted from Tan et al., <em>Optics Letters</em>, 2023
+        
+                  <p class="publication-caption">
+                    Adapted from Tan et al.,
+                    <em>Optics Letters</em>, 2023
                   </p>
                 </td>
         
-                <td style="padding:8px;width:80%;vertical-align:middle">
+                <td style="padding:16px;width:80%;vertical-align:middle;">
                   <a href="https://doi.org/10.1364/OL.480380">
                     <span class="papertitle">
                       C-Band Optical 90-Degree Hybrid Using
@@ -329,8 +389,12 @@
                   <em>Optics Letters</em>, 2023
                   <br>
         
-                  <a href="https://doi.org/10.1364/OL.480380">paper</a> /
-                  <a href="bibfiles/tan2023hybrid.bib" download>BibTeX</a>
+                  <a href="https://doi.org/10.1364/OL.480380">
+                    paper
+                  </a> /
+                  <a href="bibfiles/tan2023hybrid.bib" download>
+                    BibTeX
+                  </a>
         
                   <p>
                     We design and experimentally demonstrate a compact
@@ -345,7 +409,7 @@
             </table>
           </td>
         </tr>
-
+        <!-- End of Publications -->
         <!-- Education -->
         <tr>
           <td style="padding:16px;width:100%;vertical-align:top;">
